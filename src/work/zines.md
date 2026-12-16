@@ -38,6 +38,8 @@ Some pictures from workshops at Queen Mary and UWE.
 
 <img src="/imgs/room1.jpg" alt=""/>
 
+<img src="/imgs/room4.jpg" alt=""/>
+
 <img src="/imgs/room2.jpg" alt=""/>
 
 <img src="/imgs/room3.jpg" alt=""/>
