@@ -5,7 +5,7 @@ workTags: ["zines", "research", "project"]
 workYear: "2026"
 description: zine workshops explores zineing within the practice of making.
 thumbnail: ./imgs/zines-teaser.png
-thumbnailAlt: Radical Interaction
+thumbnailAlt: Zines
 layout: workItem
 dark: false
 ---
@@ -32,7 +32,7 @@ Here are some [slides](/presentations/zines/zine_workshop_slides.pdf) that I use
 
 Some pictures from workshops at Queen Mary and UWE.
 
-<img src="/imgs/whatwentwrong.jpeg" alt=""/>
+<img src="/imgs/whatwentwrong.jpet add .g" alt=""/>
 
 <img src="/imgs/silver.jpg" alt=""/>
 
